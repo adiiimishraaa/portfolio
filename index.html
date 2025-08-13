@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website</title>
+
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    
+    <a href="#home" class="logo">Aditya Mishra</a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <div class="home-img">
+      <img src="main.png" alt="Aditya">
+    </div>
+    <div class="home-content">
+      <h1>Hi, It's <span>Aditya</span></h1>
+      <h3 class="typing-text">I'm a <span></span></h3>
+      <p>
+        I'm a passionate and creative developer with a love for turning ideas into real-world digital experiences.
+        Whether it's building responsive websites, crafting engaging user interfaces, or solving complex problems,
+        I strive to create meaningful impact through code and design.
+      </p>
+      <div class="social-icons">
+  <a href="https://www.linkedin.com/in/aditya-mishra-56aa49326/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a> <!-- Replace with your GitHub -->
+  <a href="https://x.com/adi_968" target="_blank"><i class="fab fa-x-twitter"></i></a>
+  <a href="https://www.instagram.com/adiiimishraaa/" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://t.me/mishraAdi69" target="_blank"><i class="fab fa-telegram"></i></a>
+</div>
+
+     <a href="cv.pdf" class="btn" download>
+  <i class="fas fa-download"></i> Download CV
+</a>
+
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  
+<section class="timeline-section" id="education">
+  <h2 class="section-title">Education</h2>
+
+  <!-- Timeline -->
+  <div class="timeline">
+
+    <div class="timeline-item left reveal">
+      <div class="content">
+        <h3>10th Grade</h3>
+        <span>2020 – New Lahoria Sr Sec School</span>
+        <p>Completed with a strong foundation in Mathematics and Science.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item right reveal">
+      <div class="content">
+        <h3>12th Grade (PCM)</h3>
+        <span>2022 – New Lahoria Sr Sec School</span>
+        <p>Focused on Physics, Chemistry, Mathematics and Computer Science.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item left reveal">
+      <div class="content">
+        <h3>B.Tech in IT</h3>
+        <span>2024 – Present | Gautam Buddha University</span>
+        <p>Currently pursuing core subjects like DSA, DBMS, Web Development, and AI.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Skills -->
+ <div class="skills-box">
+  <h3 class="skills-heading">Skills</h3>
+  <div class="skills-marquee">
+    <div class="skills-track">
+  <div class="skill-item"><i class="fab fa-html5"></i><span>HTML</span></div>
+  <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+  <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+  <div class="skill-item"><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+  <div class="skill-item"><i class="fab fa-react"></i><span>React</span></div>
+  <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+  <div class="skill-item"><i class="fas fa-code"></i><span>C</span></div>
+  <div class="skill-item"><i class="fas fa-cogs"></i><span>Java (OOPs)</span></div>
+</div>
+
+  </div>
+</div>
+
+</section>
+
+
+  <!-- Projects Section -->
+ <section id="projects" class="projects-section">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-container">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>RedStore</h3>
+          <i class="fas fa-shopping-cart icon"></i>
+        </div>
+        <div class="card-back">
+          <div class="video-wrapper">
+            <video src="videos/redstore.mp4" muted loop></video>
+            <div class="video-controls">
+              <button class="play-btn"><i class="fas fa-play"></i></button>
+              <button class="pause-btn"><i class="fas fa-pause"></i></button>
+            </div>
+          </div>
+          <p class="project-desc">
+            A responsive and stylish e-commerce site that supports smooth product browsing, cart management, and checkout.
+          </p>
+          <div class="tech-stack">
+            <span><i class="fab fa-html5"></i> HTML</span>
+            <span><i class="fab fa-css3-alt"></i> CSS</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Weather Forecast</h3>
+          <i class="fas fa-cloud-sun icon"></i>
+        </div>
+        <div class="card-back">
+          <div class="video-wrapper">
+            <video src="videos/weather.mp4" muted loop></video>
+            <div class="video-controls">
+              <button class="play-btn"><i class="fas fa-play"></i></button>
+              <button class="pause-btn"><i class="fas fa-pause"></i></button>
+            </div>
+          </div>
+          <p class="project-desc">
+            Get accurate weather updates using the OpenWeather API with a clean, intuitive UI.
+          </p>
+          <div class="tech-stack">
+            <span><i class="fab fa-html5"></i> HTML</span>
+            <span><i class="fab fa-css3-alt"></i> CSS</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>AgriHub</h3>
+          <i class="fas fa-leaf icon"></i>
+        </div>
+        <div class="card-back">
+          <div class="video-wrapper">
+            <video src="videos/agrihub.mp4" muted loop></video>
+            <div class="video-controls">
+              <button class="play-btn"><i class="fas fa-play"></i></button>
+              <button class="pause-btn"><i class="fas fa-pause"></i></button>
+            </div>
+          </div>
+          <p class="project-desc">
+            A one-stop agriculture platform offering crop insights, weather alerts, and market connectivity for farmers.
+          </p>
+          <div class="tech-stack">
+            <span><i class="fab fa-react"></i> React</span>
+            <span><i class="fab fa-css3-alt"></i> CSS</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Description to Fill Space -->
+  <div class="projects-summary">
+    <p>
+      These projects reflect my ability to design responsive interfaces, integrate real-time APIs, and build scalable platforms. I aim to merge creativity with functionality in every project I create.
+    </p>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+
+<section class="contact-section" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-container">
+
+    <!-- Contact Info -->
+    <div class="contact-details">
+      <p><i class="fas fa-envelope"></i> adityamishrav820.com</p>
+      <p><i class="fas fa-phone-alt"></i> +91 7015691250</p>
+      <p><i class="fas fa-map-marker-alt"></i> Greater Noida, India</p>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/aditya-mishra-56aa49326/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://x.com/adi_968" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/adiiimishraaa/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://t.me/mishraAdi69" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/xqabgqeg" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+
+  <!-- Success Message -->
+  <div class="popup" id="popup">
+    <p>Thank you! Your message has been sent. ✅</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+  <footer class="footer">
+  <p>
+    Made with <span class="heart">❤️</span> and lots of <span class="coffee">☕</span> by 
+    <a href="https://www.linkedin.com/in/aditya-mishra-56aa49326/" target="_blank">Aditya Mishra</a>
+  </p>
+
+  <p class="tech-icons">
+    Built using 
+    <i class="fab fa-html5"></i> 
+    <i class="fab fa-css3-alt"></i> 
+    <i class="fab fa-js-square"></i> 
+   
+  </p>
+
+  <p>
+    No pixels were harmed in the making of this site. 🚀 <br>
+    Portfolio v1.0 — Always evolving.
+  </p>
+
+  <p>
+    © 2025 Aditya Mishra. All rights reserved.
+  </p>
+</footer>
+
+</section>
+
+
+
+
+
+  <!-- Scroll To Top -->
+  <button onclick="scrollToTop()" class="scroll-top-btn" title="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+</section>
+
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+
+
+  <!-- JavaScript for scroll-based navbar and reveal animation -->
+  <script>
+    // Hide navbar on scroll down, show on scroll up
+    let lastScrollTop = 0;
+    const navbar = document.querySelector('header');
+
+    window.addEventListener("scroll", function () {
+      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+      if (scrollTop > lastScrollTop) {
+        navbar.style.top = "-100px"; // scroll down
+      } else {
+        navbar.style.top = "0"; // scroll up
+      }
+
+      lastScrollTop = scrollTop;
+    });
+  </script>
+
+  <script>
+    // Reveal elements on scroll
+    function revealElements() {
+      const reveals = document.querySelectorAll('.reveal');
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = reveals[i].getBoundingClientRect().top;
+        const elementVisible = 150;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        } else {
+          reveals[i].classList.remove("active");
+        }
+      }
+    }
+
+    window.addEventListener("scroll", revealElements);
+  </script>
+
+<script>
+  const projectVideos = document.querySelectorAll('.project-card video');
+
+  projectVideos.forEach(video => {
+    video.addEventListener('mouseenter', () => video.play());
+    video.addEventListener('mouseleave', () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  });
+</script>
+<script>
+  const form = document.getElementById('contact-form');
+  const popup = document.getElementById('popup');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        popup.style.display = 'block';
+        form.reset();
+      } else {
+        alert('Error submitting the form.');
+      }
+    } catch (error) {
+      alert('Something went wrong.');
+    }
+  });
+
+  function closePopup() {
+    popup.style.display = 'none';
+  }
+
+  // Scroll to top button
+  const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+  window.addEventListener('scroll', () => {
+    if (window.pageYOffset > 200) {
+      scrollTopBtn.style.display = 'block';
+    } else {
+      scrollTopBtn.style.display = 'none';
+    }
+  });
+
+  scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+
+<script>
+  document.querySelectorAll('.project-card').forEach(card => {
+    const video = card.querySelector('video');
+    const playBtn = card.querySelector('.play-btn');
+    const pauseBtn = card.querySelector('.pause-btn');
+
+    playBtn.addEventListener('click', () => video.play());
+    pauseBtn.addEventListener('click', () => video.pause());
+
+    // Auto pause when card flips back
+    card.addEventListener('mouseleave', () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  });
+</script>
+
+
+</body>
+</html>
